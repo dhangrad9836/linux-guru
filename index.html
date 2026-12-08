@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Terminal Guru — learn the Linux command line, step by step</title>
+    <meta
+      name="description"
+      content="A free, step-by-step Linux terminal course for computer science students heading into software and data engineering. Ten modules, 48 hands-on lessons, a searchable cheatsheet and progress saved in your browser."
+    />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <a class="brand" href="#/" aria-label="Terminal Guru, home">
+        <span class="brand-mark" aria-hidden="true">$</span>
+        <span class="brand-name">terminal<span class="brand-dim">guru</span></span>
+      </a>
+
+      <div class="searchwrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search lessons and commands"
+          aria-label="Search lessons and commands"
+          autocomplete="off"
+          spellcheck="false"
+        />
+        <kbd class="search-key" aria-hidden="true">/</kbd>
+      </div>
+
+      <div class="top-actions">
+        <a class="ghost-link" href="#/cheatsheet">Cheatsheet</a>
+        <div class="progress-pill" title="Lessons completed">
+          <span id="topProgressText">0 / 48</span>
+          <span class="progress-track"><span class="progress-fill" id="topProgressFill"></span></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar" id="sidebar" aria-label="Course navigation">
+        <nav id="moduleNav" class="module-nav"></nav>
+        <div class="sidebar-foot">
+          <button class="ghost-btn" id="resetBtn" type="button">Reset progress</button>
+          <p class="sidebar-note">
+            Progress is stored in this browser only. No account, no tracking.
+          </p>
+        </div>
+      </aside>
+
+      <div class="scrim" id="scrim" hidden></div>
+
+      <main class="main" id="main" tabindex="-1"></main>
+    </div>
+
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>
